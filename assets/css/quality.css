@@ -1,0 +1,212 @@
+.quality_container {
+  margin: 40px 0 16px;
+  padding: 56px 0px 55px;
+  color: var(--white);
+  position: relative;
+  margin-bottom: 16px;
+  padding: 140px 84px 154px;
+  background: #2a2a2a;
+  background-position: center center;
+  border-radius: 40px;
+  overflow: hidden;
+}
+.quality_fly_img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 437px;
+  height: 218px;
+  object-fit: contain;
+  object-position: top right;
+}
+.quality_container h2 {
+  text-align: left;
+  margin: 0 0 32px;
+}
+.quality_container h2 span {
+  color: var(--yellow);
+}
+.quality_content > p {
+  font-family: "Cera Pro";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 1.12rem;
+  line-height: 140%;
+  letter-spacing: 0%;
+  margin: 0 0 48px;
+  width: 100%;
+  max-width: 850px;
+}
+.quality_content h4 {
+  font-family: "NAMU";
+  font-weight: 300;
+  font-style: 1750;
+  font-size: 1.5rem;
+  line-height: 120%;
+  margin: 0 0 32px;
+  max-width: 850px;
+}
+.quality_items {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.quality_title {
+  font-family: "NAMU";
+  font-weight: 300;
+  font-style: 1750;
+  font-size: 1.12rem;
+  color: var(--yellow);
+  line-height: 107%;
+  margin: 0 0 16px;
+}
+.quality_item p {
+  font-family: "Cera Pro";
+  font-weight: 300;
+  font-style: Light;
+  font-size: 1.12rem;
+  leading-trim: NONE;
+  line-height: 140%;
+}
+.quality_items > li:first-child {
+  width: 60%;
+}
+.quality_items > li:nth-child(2) {
+  width: 55%;
+}
+.quality_items > li:nth-child(3) {
+  width: 50%;
+}
+
+.img_quality img {
+  display: block;
+  width: 100%;
+}
+.img_quality {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 55%;
+  max-width: 800px;
+}
+.quality_list_items{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+.quality_list_items li{
+    padding: 50px 84px;
+    background: var(--yellow);
+    border-radius: 40px;
+    position: relative;
+    color: var(--gray);
+}
+.quality_list_items li::before{
+    content: "";
+    display: block;
+    width: 29px;
+    height: 29px;
+    background: url('data:image/svg+xml,<svg width="29" height="29" viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="14.5" cy="14.5" r="14.5" fill="%23595C5F"/><path d="M12.5496 20.0001L6.84961 14.3001L8.27461 12.8751L12.5496 17.1501L21.7246 7.9751L23.1496 9.4001L12.5496 20.0001Z" fill="%23FFEB58"/></svg>');
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 24px;
+    left: 32px;
+}
+.quality_list_items li span{
+    max-width: 270px;
+    display: block;
+    font-size: 1.5rem;
+       color: var(--gray);
+}
+@media screen and (min-width: 1520px) {
+  .quality_items > li:first-child {
+    width: 55%;
+  }
+  .quality_items > li:nth-child(2) {
+    width: 49%;
+  }
+  .quality_items > li:nth-child(3) {
+    width: 45%;
+  }
+  .quality_list_items li span{
+    font-size: 2rem;
+  }
+}
+@media screen and (max-width: 1199px) {
+  .quality_container {
+    margin-top: 0;
+    padding: 100px 30px;
+  }
+  .quality_fly_img{
+    width: 35%;
+  }
+  .quality_list_items li{
+    padding: 50px 20px 50px 70px;
+  }
+}
+@media screen and (max-width: 992px){
+.quality_items>li:first-child{
+    width: 100%;
+}
+.quality_list_items li::before{
+    width: 20px;
+    height: 20px;
+}
+.quality_list_items li{
+    padding: 40px 20px 40px 60px;
+  }
+}
+@media screen and (max-width: 767px){
+    .quality_container{
+        padding: 82px 24px 0 32px;
+    }
+    .quality_container h2 br{
+        display: none;
+    }
+    .quality_container h2{
+        margin: 0 0 24px;
+    }
+    .quality_container h2 span{
+        font-size: 1.5rem;
+        display: block;
+        margin-top: 14px;
+    }
+    .quality_items>li:nth-child(2), .quality_items>li:nth-child(3){
+        width: 100%;
+    }
+    .quality_fly_img{
+        width: 200px;
+    }
+    .img_quality{ 
+        position: relative;
+        right: 64px;
+        width: calc(100% + 87px); 
+    }
+    .quality_content > p{
+        font-size: 1rem;
+        margin: 0 0 32px;
+    }
+    .quality_title, .quality_item p{
+        font-size: 1rem;
+    }
+    .quality_items{
+       gap: 25px;
+       margin-bottom: 30px;
+    }
+    .quality_list_items{
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+    .quality_list_items li{
+    padding: 50px 30px 47px 72px;
+    border-radius: 30px;
+  }
+  .quality_list_items li span{
+    font-size: 1.37rem;
+  }
+  .quality_container{
+    margin: 0 0 8px;
+  }
+}

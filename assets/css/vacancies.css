@@ -1,0 +1,181 @@
+.vacancies_hero {
+  padding: 32px 80px 60px 84px;
+  background: #2a2a2a;
+  background-size: cover;
+  background-position: center;
+  border-radius: 40px;
+  color: var(--white);
+  position: relative;
+  box-sizing: border-box;
+}
+.sub_title {
+  font-family: "NAMU";
+  font-weight: 300;
+  font-style: 1750;
+  font-size: 18px;
+  line-height: 107%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--yellow);
+  position: absolute;
+  top: 32px;
+  left: 84px;
+}
+.sub_title::before {
+  content: "";
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--yellow);
+}
+.vacancies_hero h2 span {
+  color: var(--yellow);
+}
+.vacancies_hero h2 {
+  margin: 0 0 32px;
+  text-align: left;
+}
+.vacancies_hero p {
+  font-family: "Cera Pro";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 1.12rem;
+  max-width: 650px;
+  line-height: 140%;
+}
+.vacancies_hero {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 60px;
+  align-items: center;
+  margin: 0 0 16px;
+}
+.vacancies_hero img {
+  display: block;
+  width: 100%;
+}
+.vacancies_items {
+  padding: 48px 64px 56px;
+  border-radius: 40px;
+  background: var(--yellow);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px 120px;
+}
+.vacancies_item::before {
+  content: "";
+  display: block;
+  min-width: 29px;
+  width: 29px;
+  height: 29px;
+  background: url('data:image/svg+xml,<svg width="29" height="29" viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="14.5" cy="14.5" r="14.5" fill="%23595C5F"/><path d="M12.5496 20.0001L6.84961 14.3001L8.27461 12.8751L12.5496 17.1501L21.7246 7.9751L23.1496 9.4001L12.5496 20.0001Z" fill="%23FFEB58"/></svg>');
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.vacancies_item {
+  position: relative;
+  padding-left: 45px;
+}
+.vacancies_item h4 {
+  font-family: "NAMU";
+  font-weight: 300;
+  font-style: 1750;
+  font-size: 1.5rem;
+  line-height: 107%;
+  margin: 0 0 16px;
+}
+.vacancies_item p {
+  font-family: "Cera Pro";
+  font-weight: 300;
+  font-style: Light;
+  font-size: 1rem;
+  max-width: 226px;
+  line-height: 140%;
+}
+.more_vacancies {
+  display: flex;
+  justify-content: center;
+  margin: 54px 0 120px;
+}
+.more_vacancies a {
+  background: var(--gray);
+  color: var(--white);
+}
+.vacancies_hero_img {
+  max-width: 400px;
+}
+@media screen and (min-width: 1520px) {
+  .vacancies_item p {
+    font-size: 1.3rem;
+    max-width: 326px;
+  }
+  .vacancies_item h4 {
+    font-size: 2rem;
+  }
+  .vacancies_item::before {
+    top: 3px;
+  }
+  .vacancies_hero p {
+    font-size: 1.4rem;
+    max-width: 700px;
+  }
+  .vacancies_hero_img {
+    max-width: 500px;
+  }
+}
+@media screen and (max-width: 1199px) {
+  .vacancies_hero {
+    padding: 60px 30px;
+  }
+  .sub_title {
+    left: 30px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .vacancies_items {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+  .vacancies_hero h2 {
+    font-size: 2rem;
+  }
+}
+@media screen and (max-width: 767px) {
+  .vacancies_hero {
+    display: flex;
+    flex-direction: column;
+    padding: 32px 25px;
+  }
+  .sub_title {
+    position: static;
+    margin: 0 0 24px;
+    font-size: 1rem;
+  }
+  .vacancies_items {
+    padding: 30px 25px;
+    gap: 32px;
+  }
+  .vacancies_hero p{
+    font-size: 1rem;
+  }
+  .vacancies_hero h2 {
+    font-size: 2.4rem;
+  }
+  .vacancies_hero{
+    gap: 0;
+  }
+}
+@media screen and (max-width: 575px) {
+  .vacancies_items {
+    grid-template-columns: 1fr;
+  }
+  .vacancies_item h4 {
+    font-size: 1.4rem;
+  }
+}

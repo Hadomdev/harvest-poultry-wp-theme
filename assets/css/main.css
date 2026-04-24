@@ -1,0 +1,134 @@
+@import url(./reset.css);
+@import url(./font.css);
+@import url(./header.css);
+@import url(./hero.css);
+@import url(./brend.css);
+@import url(./popular.css);
+@import url(./why_us.css);
+@import url(./advantages.css);
+@import url(./map.css);
+@import url(./product.css);
+@import url(./footer.css);
+@import url(./product_page.css);
+@import url(./about_page.css);
+@import url(./news.css);
+@import url(./article.css);
+@import url(./vacancies.css);
+@import url(./about_us.css);
+@import url(./quality.css);
+@import url(./quality_shop.css);
+
+* {
+  --white: #fff;
+  --gray: #595c5f;
+  --light-gray: #E6E7E7;
+  --yellow: #ffeb58;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Cera Pro";
+  font-weight: 300;
+  font-style: 1750;
+  color: var(--gray);
+}
+
+.container {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+h1,
+.title {
+  font-family: "NAMU";
+  font-weight: 300;
+  font-style: 1750;
+  font-size: 3.88rem;
+  leading-trim: NONE;
+  line-height: 1.1;
+  margin: 0 0 24px;
+}
+
+h2 {
+  font-family: "NAMU";
+  font-weight: 300;
+  font-style: 1750;
+  font-size: 3.5rem;
+  leading-trim: "NONE";
+  line-height: 107%;
+  text-align: center;
+}
+
+h3 {
+}
+.overly{
+  overflow: hidden;
+}
+.btn_primery {
+  font-family: "NAMU";
+  font-weight: 300;
+  font-style: 1750;
+  font-size: 1.25rem;
+  leading-trim: NONE;
+  line-height: 1;
+  height: 61px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  max-width: max-content;
+  padding: 0 22px 3px;
+  background: var(--yellow);
+  color: var(--gray);
+  border-radius: 10px;
+  border: 1px solid transparent;
+  transition: all 0.3s linear;
+  cursor: pointer;
+}
+.btn_primery:hover {
+  color: var(--yellow);
+  border-color: var(--yellow);
+  background: var(--gray);
+}
+
+.swiper-pagination-bullet-active{
+    background: var(--gray);
+}
+
+@media screen and (min-width: 1520px) {
+  h1,
+  .title {
+    font-size: 5rem;
+  }
+  .btn_primery {
+    font-size: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  h1,
+  .title {
+    font-size: 2.63rem;
+    margin: 0 0 16px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .btn_primery {
+    font-size: 1rem;
+    height: 50px;
+    padding: 0 17px;
+  }
+  h2{
+    font-size: 2.38rem;
+  }
+  .container{
+    padding: 0 8px;
+  }
+}

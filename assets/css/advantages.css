@@ -1,0 +1,79 @@
+.advantages {
+  padding: 60px 0;
+}
+.advantages_container {
+  padding: 120px 40px 180px;
+  background: #2a2a2a;
+  background-size: cover;
+  background-position: center;
+  border-radius: 40px;
+  color: var(--white);
+  font-family: "NAMU";
+  font-weight: 300;
+  font-style: 1750;
+}
+.num_item span {
+  color: var(--yellow);
+  font-size: 4.13rem;
+  leading-trim: NONE;
+  line-height: 107%;
+  letter-spacing: 0%;
+  text-align: center;
+  display: block;
+  margin: 0 0 16px;
+}
+.nums_items {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  text-align: center;
+  justify-items: center;
+  margin-top: 88px;
+}
+.nums_items p {
+  font-size: 1.12rem;
+}
+.num_item {
+  max-width: 164px;
+}
+@media screen and (min-width: 1520px) {
+  .num_item {
+    max-width: 200px;
+  }
+  .num_item span {
+    font-size: 5rem;
+  }
+  .nums_items p {
+    font-size: 1.5rem;
+  }
+}
+@media screen and (max-width: 992px) {
+  .num_item span {
+    font-size: 3rem;
+  }
+  .nums_items p {
+    font-size: 0.87rem;
+  }
+  .num_item {
+    max-width: 130px;
+  }
+  .advantages_container {
+    padding: 60px 30px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .nums_items {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px 4px;
+    margin: 0;
+  }
+  .advantages_container {
+    padding: 32px 16px 56px;
+  }
+  .advantages_container h2 {
+    display: none;
+  }
+  .advantages {
+    padding: 40px 0;
+  }
+}

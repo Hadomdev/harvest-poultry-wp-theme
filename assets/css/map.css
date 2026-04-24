@@ -1,0 +1,106 @@
+.map_section{
+    padding: 60px 0;
+}
+.map_box iframe {
+  width: 100%;
+  height: 70vh;
+  min-height: 400px;
+  max-height: 700px;
+}
+.map_box {
+  overflow: hidden;
+  border-radius: 30px;
+  margin: 48px 0;
+} 
+.filter_category{
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 0 0 48px;
+}
+.filter_category li{
+    padding: 11px 18px 14px;
+    font-size: .87rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all .3s linear;
+    background: var(--light-gray);
+}
+.filter_category li:hover{
+    opacity: .7;
+}
+.filter_category li.active{
+    background: var(--yellow);
+}
+.filter_result {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.filter_result_items{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:12px 52px;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+}
+.filter_result_items li{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    justify-content: space-between;
+    max-width: 70%;
+}
+.filter_result_items p{
+    line-height: 1.2;
+}
+.filter_result_items p span{
+    font-weight: 700;
+}
+.store_item_link {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    justify-content: space-between;
+    width: 100%;
+    color: inherit;
+    text-decoration: none;
+}
+.store_item_link:hover .map_sercle {
+    background: var(--gray);
+    color: var(--yellow);
+}
+.map_sercle{
+    width: 51px;
+    min-width: 51px;
+    height: 51px;
+    border-radius: 50%;
+    font-size: .75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gray);
+    background: var(--yellow);
+    transition: all .3s linear;
+}
+
+@media screen and (max-width: 767px) {
+    .filter_result_items{
+        grid-template-columns: 1fr;
+    }
+    .filter_result_items li{
+        max-width: 100%;
+    }
+    .map_box{
+        margin: 32px 0;
+    }
+    .map_section{
+        padding: 40px 0;
+    }
+    .filter_map{
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}

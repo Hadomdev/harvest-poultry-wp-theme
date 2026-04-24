@@ -1,0 +1,72 @@
+.hero_container {
+  padding: 84px 86px 94px;
+  background: #2a2a2a;
+  background-size: cover;
+  background-position: center;
+  border-radius: 40px;
+  color: var(--white);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+.hero_container .sub_title {
+  font-family: "NAMU";
+  font-weight: 300;
+  font-style: 1750;
+  font-size: 2.63rem;
+  leading-trim: NONE;
+  text-align: left;
+  line-height: 1.15;
+  margin: 0 0 48px;
+  position: static !important;
+  letter-spacing: 0%;
+}
+.hero_container .sub_title{
+  color: var(--white);
+}
+.hero_container .sub_title::before{
+  content: none;
+}
+.hero_img {
+  width: 85%;
+  margin-left: auto;
+}
+.hero_img img {
+  display: block;
+  width: 100%;
+}
+
+@media screen and (min-width: 1520px) {
+  .hero_container .sub_title {
+    font-size: 3.5rem;
+  }
+}
+@media screen and (max-width: 1199px) {
+  .hero_container {
+    padding: 60px 30px;
+  }
+  .hero_container .sub_title {
+    font-size: 1.38rem;
+  }
+}
+@media screen and (max-width: 767px) {
+  .hero_container .sub_title {
+    margin: 0 0 30px;
+    text-align: center;
+  }
+  .hero_container {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: center;
+    text-align: center;
+    padding: 56px 30px;
+  }
+  .hero_img{
+    margin: 0 auto;
+    width: 70%;
+  }
+  .hero_container .btn_primery{
+    margin: 0 auto;
+  }
+}

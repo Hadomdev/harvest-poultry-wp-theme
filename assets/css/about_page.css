@@ -1,0 +1,386 @@
+.about_page {
+  padding: 55px 0 100px;
+  font-family: "NAMU";
+  leading-trim: NONE;
+  background: #595c5f10;
+}
+.cooperation_block {
+  text-align: center;
+}
+.cooperation_block > p {
+  text-align: center;
+  margin: 32px 0 48px;
+}
+.cooperation_block input {
+  border-radius: 14px;
+  outline: none;
+  border: none;
+  background: #f6f7f7;
+  padding: 15px 16px 20px;
+  display: block;
+  margin: 0 0 16px;
+  font-family: "NAMU";
+  font-weight: 300;
+  font-size: 1.25rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+.cooperation_block form {
+  padding: 32px;
+  border-radius: 40px;
+  background: #fff;
+  max-width: 496px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  width: 100%;
+}
+form .btn_primery {
+  font-size: 1.25rem;
+  max-width: 100%;
+  margin-top: 24px;
+  width: 100%;
+}
+.more_info_title {
+  font-weight: 300;
+  font-style: 1750;
+  font-size: 1.74rem;
+  line-height: 107%;
+  margin: 0 0 32px;
+}
+.about_page_more {
+  text-align: center;
+  margin: 130px 0 0;
+}
+.about_page_more a {
+  font-size: 1.5rem;
+  color: var(--gray);
+  display: block;
+  width: max-content;
+  margin: 0 auto 16px;
+  transition: all 0.3s linear;
+}
+.about_page_more a:hover {
+  color: #000;
+}
+.about_page_more li {
+  margin: 0 0 32px;
+}
+.about_page_more p {
+  font-family: "Cera Pro";
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 107%;
+}
+.cooperation_items {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.cooperation_item {
+  padding: 32px 55px 48px;
+  background: var(--gray);
+  border-radius: 40px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  text-align: left;
+}
+.cooperation_item::before {
+  content: "";
+  display: block;
+  width: 20px;
+  height: 20px;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--yellow);
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+.cooperation_item_title {
+  font-family: "NAMU";
+  font-weight: 300;
+  font-style: 1750;
+  font-size: 2.63rem;
+  leading-trim: NONE;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: var(--yellow);
+  margin: 0 0 24px;
+}
+.cooperation_item a{
+  margin-top: auto;
+}
+.cooperation_item p{
+  font-size: 1.12rem;
+  font-family: "Cera Pro";
+font-weight: 300;
+font-style: Light; 
+line-height: 140%; 
+  color: var(--white);
+  margin: 0 0 32px;
+}
+.for_container{
+  margin-top: 16px;
+  padding: 48px 48px 48px 56px;
+  border-radius: 40px;
+  background: var(--yellow);
+  display: grid;
+  align-items: center;
+  gap: 30px;
+  grid-template-columns: 1fr 1fr;
+}
+.for_container button{
+  background: var(--gray);
+  color: var(--white);
+  cursor: pointer;
+}
+.for_container>div:first-child{
+  max-width: 515px;
+  text-align: left;
+}
+.for_container h3{
+   font-family: "NAMU";
+  font-weight: 300;
+  font-style: 1750;
+  font-size: 2.63rem;
+  margin: 0 0 32px;
+}
+.form_title{
+  margin: 0 0 12px;
+  color: #595c5f76;
+  font-size: 1rem;
+  text-align: left;
+}
+@media screen and (max-width: 1199px) {
+  .cooperation_item{
+    padding: 25px 45px 25px;
+  }
+  .about_page{
+    padding-top: 50px;
+  }
+  .for_container{
+    padding: 60px 30px;
+  }
+  .cooperation_item_title{
+    font-size: 2rem;
+    margin-bottom: 16px;
+  }
+  .cooperation_item p{
+    font-size: 1rem;
+    margin: 0 0 16px;
+  }
+  .about_page_more{
+    margin: 56px 0;
+  }
+}
+@media screen and (max-width: 767px) {
+  .cooperation_items{
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .about_page{
+    padding-top: 32px;
+  }
+  .cooperation_block > p{
+    margin: 24px auto 32px;
+    width: 90%;
+  }
+      .cooperation_item {
+        padding: 32px 48px;
+        border-radius: 30px;
+    }
+    .cooperation_item::before{
+      width: 16px;
+      height: 16px;
+    }
+    .more_info_title{
+      font-size: 1.6rem;
+      width: 90%;
+      max-width: 400px;
+      margin: 0 auto 24px;
+    }
+    .about_page_more p{
+      font-size: .87rem;
+    }
+    .about_page_more a{
+      font-size: 1.4rem;
+    }
+    .about_page{
+      padding-bottom: 0;
+    }
+    .about_page_more{
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 0;
+      padding-bottom: 24px;
+    }
+    .for_container h3{
+      font-size: 2rem;
+    }
+    .for_container>div:first-child{
+      text-align: center;
+    }
+    .for_container{
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      padding: 32px 16px 16px;
+    }
+}
+
+/* CF7 */
+.wpcf7 form {
+    padding: 32px;
+    border-radius: 40px;
+    background: #fff;
+    max-width: 496px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    width: 100%;
+}
+.wpcf7 .wpcf7-form-control-wrap {
+    display: block;
+    margin: 0 0 16px;
+}
+.wpcf7 input[type="text"],
+.wpcf7 input[type="tel"],
+.wpcf7 input[type="email"],
+.wpcf7 select {
+    border-radius: 14px;
+    outline: none;
+    border: none;
+    background: #f6f7f7;
+    padding: 15px 16px 20px;
+    display: block;
+    font-size: 1.25rem;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: "NAMU";
+    font-weight: 300;
+    margin: 0;
+}
+.coop-dropdown {
+    position: relative;
+    margin: 0 0 16px;
+    user-select: none;
+}
+.coop-dropdown__trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    border-radius: 14px;
+    background: #f6f7f7;
+    padding: 15px 16px 20px;
+    font-family: "NAMU";
+    font-weight: 300;
+    font-size: 1.25rem;
+    color: var(--gray);
+    cursor: pointer;
+    box-sizing: border-box;
+}
+.coop-dropdown__arrow {
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+    color: var(--gray);
+}
+.coop-dropdown.is-open .coop-dropdown__arrow {
+    transform: rotate(180deg);
+}
+.coop-dropdown__list {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(89,92,95,0.12);
+    overflow: hidden;
+    z-index: 10;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-6px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    list-style: none;
+    padding: 6px 0;
+    margin: 0;
+}
+.coop-dropdown.is-open .coop-dropdown__list {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+.coop-dropdown__item {
+    padding: 12px 16px;
+    font-family: "NAMU";
+    font-weight: 300;
+    font-size: 1.12rem;
+    color: var(--gray);
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+.coop-dropdown__item:hover,
+.coop-dropdown__item.is-active {
+    background: #f6f7f7;
+}
+.coop-dropdown__item.is-active {
+    color: #000;
+}
+.coop-dropdown--error .coop-dropdown__trigger {
+    outline: 2px solid #e74c3c;
+}
+.wpcf7 input[readonly] {
+    cursor: default;
+}
+.wpcf7 .wpcf7-submit {
+    font-family: "NAMU";
+    font-weight: 300;
+    font-size: 1.25rem;
+    height: 61px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+    padding: 0 22px 3px;
+    background: var(--gray);
+    color: var(--white);
+    border-radius: 10px;
+    border: 1px solid transparent;
+    transition: all 0.3s linear;
+    cursor: pointer;
+    margin-top: 24px;
+    box-sizing: border-box;
+}
+.wpcf7 .wpcf7-submit:hover {
+    color: var(--gray);
+    border-color: var(--gray);
+    background: transparent;
+}
+.wpcf7 .wpcf7-response-output {
+    margin: 12px 0 0;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: .9rem;
+    border: none;
+    text-align: center;
+}
+.wpcf7 .wpcf7-mail-sent-ok {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+.wpcf7 .wpcf7-mail-sent-ng,
+.wpcf7 .wpcf7-spam-blocked,
+.wpcf7 .wpcf7-validation-errors {
+    background: #fce4ec;
+    color: #c62828;
+}
+.wpcf7 .wpcf7-not-valid-tip {
+    font-size: .8rem;
+    color: #c62828;
+    margin-top: 4px;
+    display: block;
+}
